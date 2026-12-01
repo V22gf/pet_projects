@@ -1,6 +1,6 @@
 import secrets
 import string
-
+import cryptography
 
 def create_password():
     alf = string.ascii_letters + string.digits + "!#$^*"
